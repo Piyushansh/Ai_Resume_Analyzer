@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+google-generativeai
+python-dotenv
+# additional dependencies
+requests
+numpy
+pandas
